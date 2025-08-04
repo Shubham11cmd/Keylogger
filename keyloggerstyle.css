@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 10px;
+}
+
+#he{
+    width:fit-content;
+    border: 5px solid;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 200px;
+
+}
+#Keys{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    flex-wrap: wrap;
+}
+.buttlog{
+    width: 900px;
+    height: 90px;
+    background-color: yellow;
+    border: solid;
+}
